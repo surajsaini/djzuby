@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DJ Zuby — International Female DJ | Bookings, Upcoming Shows, and Music. Book for events, clubs, and festivals." />
+  <title>DJ Zuby | Official Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav-logo">DJ <span>ZUBY</span></div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#shows" class="nav-link">Shows</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#contact" class="nav-link">Book Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-sub">International DJ &amp; Music Artist</p>
+      <h1 class="hero-title">
+        <span class="glitch" data-text="DJ ZUBY">DJ ZUBY</span>
+      </h1>
+      <p class="hero-tagline">Turning energy into music &mdash; one beat at a time</p>
+      <div class="hero-cta">
+        <a href="#shows" class="btn btn-primary">Upcoming Shows</a>
+        <a href="#contact" class="btn btn-outline">Book Now</a>
+      </div>
+      <!-- Equalizer bars -->
+      <div class="equalizer" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <!-- Lady DJ SVG Illustration -->
+    <div class="hero-svg-wrap" aria-hidden="true">
+      <svg class="dj-lady-svg" viewBox="0 0 340 480" xmlns="http://www.w3.org/2000/svg">
+        <!-- Desk / Controller -->
+        <rect x="40" y="320" width="260" height="100" rx="12" fill="#1a0033" stroke="#9b5de5" stroke-width="2"/>
+        <rect x="55" y="332" width="100" height="76" rx="8" fill="#0d0020"/>
+        <rect x="185" y="332" width="100" height="76" rx="8" fill="#0d0020"/>
+        <!-- Turntable circles -->
+        <circle cx="105" cy="370" r="32" fill="#160028" stroke="#9b5de5" stroke-width="1.5"/>
+        <circle cx="105" cy="370" r="20" fill="#0d0020" stroke="#f72585" stroke-width="1"/>
+        <circle cx="105" cy="370" r="6" fill="#9b5de5"/>
+        <circle cx="235" cy="370" r="32" fill="#160028" stroke="#9b5de5" stroke-width="1.5"/>
+        <circle cx="235" cy="370" r="20" fill="#0d0020" stroke="#f72585" stroke-width="1"/>
+        <circle cx="235" cy="370" r="6" fill="#9b5de5"/>
+        <!-- Volume knobs -->
+        <circle cx="155" cy="345" r="8" fill="#9b5de5"/>
+        <circle cx="175" cy="355" r="6" fill="#f72585"/>
+        <circle cx="155" cy="370" r="6" fill="#4cc9f0"/>
+        <circle cx="175" cy="380" r="8" fill="#9b5de5"/>
+        <!-- Crossfader -->
+        <rect x="140" y="392" width="60" height="8" rx="4" fill="#2a0044"/>
+        <rect x="155" y="390" width="14" height="12" rx="3" fill="#f72585"/>
+        <!-- Body -->
+        <ellipse cx="170" cy="280" rx="45" ry="55" fill="#6a1f8c"/>
+        <!-- Arms -->
+        <path d="M125 275 Q90 290 80 320" stroke="#6a1f8c" stroke-width="18" stroke-linecap="round" fill="none"/>
+        <path d="M215 275 Q250 290 260 320" stroke="#6a1f8c" stroke-width="18" stroke-linecap="round" fill="none"/>
+        <!-- Hands -->
+        <ellipse cx="80" cy="323" rx="12" ry="10" fill="#c97c50"/>
+        <ellipse cx="260" cy="323" rx="12" ry="10" fill="#c97c50"/>
+        <!-- Neck -->
+        <rect x="160" y="220" width="20" height="28" rx="6" fill="#c97c50"/>
+        <!-- Head -->
+        <ellipse cx="170" cy="200" rx="38" ry="42" fill="#c97c50"/>
+        <!-- Hair -->
+        <path d="M132 185 Q128 145 170 138 Q212 145 208 185" fill="#1a0000"/>
+        <path d="M132 185 Q118 210 128 230" stroke="#1a0000" stroke-width="10" stroke-linecap="round" fill="none"/>
+        <path d="M208 185 Q222 210 212 230" stroke="#1a0000" stroke-width="10" stroke-linecap="round" fill="none"/>
+        <!-- Hair curls falling -->
+        <path d="M136 195 Q120 220 130 245 Q140 260 128 280" stroke="#1a0000" stroke-width="8" stroke-linecap="round" fill="none"/>
+        <!-- Eyes -->
+        <ellipse cx="157" cy="198" rx="7" ry="8" fill="#fff"/>
+        <ellipse cx="183" cy="198" rx="7" ry="8" fill="#fff"/>
+        <ellipse cx="158" cy="199" rx="4" ry="5" fill="#2a0044"/>
+        <ellipse cx="184" cy="199" rx="4" ry="5" fill="#2a0044"/>
+        <circle cx="159" cy="198" r="1.5" fill="#fff"/>
+        <circle cx="185" cy="198" r="1.5" fill="#fff"/>
+        <!-- Eyebrows -->
+        <path d="M150 190 Q157 186 164 190" stroke="#1a0000" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <path d="M176 190 Q183 186 190 190" stroke="#1a0000" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <!-- Nose -->
+        <path d="M168 208 Q170 216 172 208" stroke="#a0643a" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+        <!-- Lips -->
+        <path d="M159 222 Q170 230 181 222" stroke="#f72585" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <path d="M159 222 Q170 218 181 222" stroke="#f72585" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+        <!-- Headphones -->
+        <path d="M133 195 Q130 160 170 155 Q210 160 207 195" stroke="#9b5de5" stroke-width="6" stroke-linecap="round" fill="none"/>
+        <rect x="124" y="190" width="18" height="26" rx="8" fill="#9b5de5"/>
+        <rect x="198" y="190" width="18" height="26" rx="8" fill="#9b5de5"/>
+        <!-- Sparkles / notes -->
+        <text x="270" y="220" font-size="18" fill="#f72585" class="float-note">♪</text>
+        <text x="50" y="250" font-size="14" fill="#4cc9f0" class="float-note2">♫</text>
+        <text x="290" y="280" font-size="12" fill="#9b5de5" class="float-note3">★</text>
+        <!-- Glow behind turntable left -->
+        <circle cx="105" cy="370" r="38" fill="none" stroke="#9b5de5" stroke-width="1" opacity="0.4" class="spin-glow"/>
+        <circle cx="235" cy="370" r="38" fill="none" stroke="#f72585" stroke-width="1" opacity="0.4" class="spin-glow"/>
+      </svg>
+    </div>
+
+    <div class="hero-overlay" aria-hidden="true"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <h2 class="section-title">About <span>DJ Zuby</span></h2>
+      <div class="about-grid">
+        <div class="about-img-wrap">
+          <img src="images/djzuby (1).png" alt="DJ Zuby performing" class="about-img" loading="lazy" />
+          <div class="about-img-glow"></div>
+        </div>
+        <div class="about-text">
+          <h3>Born to Move the Floor</h3>
+          <p>
+            DJ Zuby is a dynamic and versatile DJ and music artist known for crafting electrifying sets that blend
+            <strong>EDM, House, Bollywood, and Hip-Hop</strong> into an unforgettable sonic experience.
+            With years of experience performing at clubs, festivals, and private events across Asia and beyond,
+            she has carved a niche as one of the most exciting female DJs in the circuit.
+          </p>
+          <p>
+            Her ability to read a crowd and seamlessly transition between genres keeps dance floors packed from the
+            first beat to the last. From intimate luxury lounges to massive festival stages, DJ Zuby brings the same
+            passion, energy, and precision to every performance.
+          </p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Events</span></div>
+            <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Countries</span></div>
+            <div class="stat"><span class="stat-num">8+</span><span class="stat-label">Years Exp.</span></div>
+          </div>
+          <div class="about-social">
+            <a href="https://www.instagram.com/djzuby_/" target="_blank" rel="noopener" class="btn btn-social btn-insta">
+              Follow on Instagram
+            </a>
+            <a href="https://www.facebook.com/ZubyMajeedOfficial" target="_blank" rel="noopener" class="btn btn-social btn-fb">
+              Follow on Facebook
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPCOMING SHOWS -->
+  <section class="section shows" id="shows">
+    <div class="container">
+      <h2 class="section-title">Upcoming <span>Shows</span></h2>
+      <div class="shows-list">
+
+        <article class="show-card">
+          <div class="show-date-block">
+            <span class="show-month">MAR</span>
+            <span class="show-day">07</span>
+            <span class="show-year">2025</span>
+          </div>
+          <div class="show-info">
+            <h3 class="show-name">Holi Rush</h3>
+            <p class="show-venue">City of Dreams Sri Lanka</p>
+            <p class="show-desc">Join the mayhem — a luxurious Holi celebration featuring explosive beats and non-stop energy. A night you will never forget.</p>
+            <span class="show-badge">Upcoming</span>
+          </div>
+          <div class="show-action">
+            <a href="#contact" class="btn btn-outline btn-sm">Get Tickets Info</a>
+          </div>
+        </article>
+
+        <div class="shows-more">
+          <p>More shows coming soon — stay tuned via Instagram &amp; Facebook.</p>
+          <a href="https://www.instagram.com/djzuby_/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Follow for Updates</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <h2 class="section-title">Gallery</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images/djzuby (1).png" alt="DJ Zuby performance 1" loading="lazy" />
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/djzuby (2).png" alt="DJ Zuby performance 2" loading="lazy" />
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/djzuby (3).png" alt="DJ Zuby performance 3" loading="lazy" />
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/djzuby (4).png" alt="DJ Zuby performance 4" loading="lazy" />
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+      </div>
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="DJ Zuby enlarged" />
+      </div>
+    </div>
+  </section>
+
+  <!-- SHARE -->
+  <section class="section share-section">
+    <div class="container share-inner">
+      <h2 class="section-title">Share the Vibe</h2>
+      <p class="share-desc">Love the show? Share DJ Zuby's page with your friends.</p>
+      <div class="share-buttons">
+        <button class="share-btn share-wa" id="shareWa" aria-label="Share on WhatsApp">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </button>
+        <button class="share-btn share-fb-share" id="shareFb" aria-label="Share on Facebook">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          Facebook
+        </button>
+        <button class="share-btn share-tw" id="shareTw" aria-label="Share on X (Twitter)">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          X / Twitter
+        </button>
+        <button class="share-btn share-copy" id="shareCopy" aria-label="Copy link">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copy Link
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">Book <span>DJ Zuby</span></h2>
+      <p class="contact-sub">Available for clubs, festivals, corporate events, and private parties. Fill in the form and she will get back to you.</p>
+      <div class="contact-grid">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="fname">Your Name</label>
+            <input type="text" id="fname" name="name" placeholder="Full name" required />
+          </div>
+          <div class="form-group">
+            <label for="femail">Email Address</label>
+            <input type="email" id="femail" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="fphone">Phone / WhatsApp</label>
+            <input type="tel" id="fphone" name="phone" placeholder="+1 234 567 8900" />
+          </div>
+          <div class="form-group">
+            <label for="fevent">Event Type</label>
+            <select id="fevent" name="event_type">
+              <option value="">Select event type</option>
+              <option value="Club Night">Club Night</option>
+              <option value="Festival">Festival</option>
+              <option value="Corporate Event">Corporate Event</option>
+              <option value="Private Party">Private Party</option>
+              <option value="Wedding">Wedding</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="fdate">Event Date</label>
+            <input type="date" id="fdate" name="event_date" />
+          </div>
+          <div class="form-group form-full">
+            <label for="fmsg">Message</label>
+            <textarea id="fmsg" name="message" rows="4" placeholder="Tell us about your event, venue, location, and any special requirements..."></textarea>
+          </div>
+          <div class="form-full">
+            <button type="submit" class="btn btn-primary btn-block" id="formSubmitBtn">Send Booking Enquiry</button>
+          </div>
+          <div class="form-status" id="formStatus" aria-live="polite"></div>
+        </form>
+        <div class="contact-info">
+          <div class="contact-card">
+            <h3>Get In Touch</h3>
+            <p>For direct enquiries:</p>
+            <a href="mailto:zubi.majeed03@gmail.com" class="contact-email">zubi.majeed03@gmail.com</a>
+            <hr class="divider" />
+            <p>Follow DJ Zuby on social media:</p>
+            <a href="https://www.instagram.com/djzuby_/" target="_blank" rel="noopener" class="social-link">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              @djzuby_
+            </a>
+            <a href="https://www.facebook.com/ZubyMajeedOfficial" target="_blank" rel="noopener" class="social-link">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              Zuby Majeed Official
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">DJ <span>ZUBY</span></div>
+      <p class="footer-copy">&copy; 2025 DJ Zuby. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/djzuby_/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/ZubyMajeedOfficial" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
